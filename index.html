@@ -1,0 +1,982 @@
+<!doctype html>
+<html lang="en" class="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Agie Nugroho — Portfolio</title>
+    <meta
+      name="description"
+      content="Agie Nugroho, Data Analyst & fresh graduate in Mathematics. SQL, Python, Power BI, Tableau & Excel — turning raw data into actionable business insights."
+    />
+    <meta
+      name="keywords"
+      content="Data Analyst, SQL, Python, Power BI, Tableau, Excel, Data Visualization, Business Intelligence, Portfolio"
+    />
+    <meta name="author" content="Agie Nugroho" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Agie Nugroho — Data Analyst Portfolio" />
+    <meta
+      property="og:description"
+      content="Transforming raw data into actionable business insights. SQL · Python · Power BI · Tableau · Excel."
+    />
+    <meta
+      property="og:image"
+      content="https://placehold.co/1200x630/2563EB/FFFFFF?text=Agie+Nugroho+%E2%80%94+Data+Analyst"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📊</text></svg>"
+    />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Structured data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Agie Nugroho",
+        "jobTitle": "Data Analyst",
+        "description": "Fresh graduate in Mathematics specializing in Data Analytics, SQL, Python, Power BI, Tableau and Excel.",
+        "alumniOf": "Jenderal Soedirman University",
+        "knowsAbout": [
+          "SQL",
+          "Python",
+          "Power BI",
+          "Tableau",
+          "Excel",
+          "Data Analysis",
+          "Business Intelligence"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <!-- Loading screen -->
+    <div id="loader" aria-hidden="true">
+      <div class="loader-mark">
+        <span class="loader-bar"></span><span class="loader-bar"></span
+        ><span class="loader-bar"></span>
+      </div>
+    </div>
+
+    <!-- Scroll progress -->
+    <div id="scroll-progress"></div>
+
+    <!-- Navbar -->
+    <header id="navbar">
+      <nav class="nav-inner">
+        <a href="#home" class="brand">
+          <span class="brand-mark">AN</span>
+          <span class="brand-name">Agie Nugroho</span>
+        </a>
+
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#certificates" class="nav-link">Certificates</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button id="theme-toggle" aria-label="Toggle dark mode">
+            <i data-lucide="sun" class="icon-sun"></i>
+            <i data-lucide="moon" class="icon-moon"></i>
+          </button>
+          <a href="#contact" class="btn btn-primary btn-sm">Hire Me</a>
+          <button id="menu-toggle" aria-label="Toggle menu">
+            <i data-lucide="menu"></i>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ================= HERO ================= -->
+      <section id="home" class="hero">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <svg
+          class="hero-chart"
+          viewBox="0 0 1200 300"
+          preserveAspectRatio="none"
+          aria-hidden="true"
+        >
+          <polyline
+            id="hero-line"
+            points="0,220 100,190 200,210 300,150 400,170 500,110 600,140 700,90 800,120 900,60 1000,95 1100,40 1200,70"
+          />
+        </svg>
+
+        <div class="container hero-inner">
+          <p class="eyebrow reveal">Data Analyst Inspiring· Fresh Graduate</p>
+          <h1 class="hero-title reveal">
+            Hi, I'm <span class="text-gradient">Agie Nugroho</span>.<br />
+            I turn raw data into
+            <span class="underline-accent">decisions</span>.
+          </h1>
+          <p class="hero-subtitle reveal">
+            Bachelor of Mathematics from Jenderal Soedirman University, focused
+            on data analytics, business intelligence, and visualization, helping
+            teams read their numbers clearly and act on them with confidence.
+          </p>
+
+          <div class="hero-actions reveal">
+            <a
+              href="./assets/Agie Nugroho_CV_English.pdf"
+              class="btn btn-primary"
+              download
+            >
+              <i data-lucide="download"></i> Download CV
+            </a>
+            <a href="#projects" class="btn btn-secondary">
+              <i data-lucide="layout-grid"></i> View Projects
+            </a>
+            <a href="#contact" class="btn btn-ghost">
+              <i data-lucide="mail"></i> Contact Me
+            </a>
+          </div>
+
+          <div class="hero-badges reveal" aria-label="Core tools">
+            <span class="badge float-1">SQL</span>
+            <span class="badge float-2">Python</span>
+            <span class="badge float-4">Excel</span>
+            <span class="badge float-5">Tableau</span>
+            <span class="badge float-6">GitHub</span>
+          </div>
+        </div>
+
+        <a href="#about" class="scroll-cue" aria-label="Scroll down">
+          <i data-lucide="chevron-down"></i>
+        </a>
+      </section>
+
+      <!-- ================= ABOUT ================= -->
+      <section id="about" class="section">
+        <div class="container">
+          <p class="eyebrow reveal">About</p>
+          <h2 class="section-title reveal">From equations to insights</h2>
+
+          <div class="about-grid">
+            <div class="about-copy reveal">
+              <p>
+                I'm a fresh graduate with a Bachelor's degree in Mathematics
+                from Jenderal Soedirman University, passionate about data
+                analytics, business intelligence, data visualization, SQL,
+                Python, Excel, Power BI, and Tableau.
+              </p>
+              <p>
+                I enjoy transforming complex datasets into meaningful insights
+                that help businesses make better decisions. Through internships,
+                academic projects, and independent learning, I've built hands-on
+                experience in data cleaning, exploratory data analysis,
+                dashboard development, and statistical analysis.
+              </p>
+              <p>
+                My strengths are analytical thinking, problem solving, attention
+                to detail, continuous learning, teamwork, and communication and
+                my goal is to become a professional Data Analyst who leverages
+                data to solve real business problems and support strategic
+                decision-making.
+              </p>
+            </div>
+
+            <div class="about-stats">
+              <div class="stat-card reveal">
+                <span class="stat-number" data-count="5">0</span
+                ><span class="stat-suffix">+</span>
+                <p class="stat-label">Projects Completed</p>
+              </div>
+              <div class="stat-card reveal">
+                <span class="stat-number" data-count="6">0</span
+                ><span class="stat-suffix">+</span>
+                <p class="stat-label">Core Technologies</p>
+              </div>
+              <div class="stat-card reveal">
+                <i data-lucide="layout-dashboard" class="stat-icon"></i>
+                <p class="stat-label">Interactive Dashboards</p>
+              </div>
+              <div class="stat-card reveal">
+                <i data-lucide="sprout" class="stat-icon"></i>
+                <p class="stat-label">Continuous Learner</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= SKILLS ================= -->
+      <section id="skills" class="section section-alt">
+        <div class="container">
+          <p class="eyebrow reveal">Skills</p>
+          <h2 class="section-title reveal">My analytics toolkit</h2>
+          <p class="section-subtitle reveal">
+            Grouped by how I actually use them in a data project from raw query
+            to polished dashboard.
+          </p>
+
+          <div class="skills-grid">
+            <div class="skill-card reveal">
+              <i data-lucide="terminal" class="skill-icon"></i>
+              <h3>Programming</h3>
+              <div class="chip-row">
+                <span class="chip">SQL</span><span class="chip">Python</span>
+              </div>
+            </div>
+
+            <div class="skill-card reveal">
+              <i data-lucide="search" class="skill-icon"></i>
+              <h3>Analytics</h3>
+              <div class="chip-row">
+                <span class="chip">Data Cleaning</span
+                ><span class="chip">Data Wrangling</span>
+                <span class="chip">EDA</span
+                ><span class="chip">Statistical Analysis</span>
+                <span class="chip">Reporting</span>
+              </div>
+            </div>
+
+            <div class="skill-card reveal">
+              <i data-lucide="bar-chart-3" class="skill-icon"></i>
+              <h3>Visualization &amp; BI</h3>
+              <div class="chip-row">
+                <span class="chip">Power BI</span
+                ><span class="chip">Tableau</span>
+                <span class="chip">Microsoft Excel</span>
+              </div>
+            </div>
+
+            <div class="skill-card reveal">
+              <i data-lucide="package" class="skill-icon"></i>
+              <h3>Python Libraries</h3>
+              <div class="chip-row">
+                <span class="chip">Pandas</span><span class="chip">NumPy</span>
+                <span class="chip">Matplotlib</span
+                ><span class="chip">Scikit-learn (Basic)</span>
+              </div>
+            </div>
+
+            <div class="skill-card reveal">
+              <i data-lucide="database" class="skill-icon"></i>
+              <h3>Database</h3>
+              <div class="chip-row">
+                <span class="chip">SQL Server</span
+                ><span class="chip">MySQL</span>
+              </div>
+            </div>
+
+            <div class="skill-card reveal">
+              <i data-lucide="git-branch" class="skill-icon"></i>
+              <h3>Tools</h3>
+              <div class="chip-row">
+                <span class="chip">Git</span><span class="chip">GitHub</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= EXPERIENCE / TIMELINE ================= -->
+      <section id="experience" class="section">
+        <div class="container">
+          <p class="eyebrow reveal">Experience</p>
+          <h2 class="section-title reveal">Education &amp; experience</h2>
+
+          <div class="timeline">
+            <div class="timeline-item reveal">
+              <div class="timeline-dot">
+                <i data-lucide="graduation-cap"></i>
+              </div>
+              <div class="timeline-content">
+                <span class="timeline-date">2022 — 2026</span>
+                <h3>Bachelor of Mathematics</h3>
+                <p class="timeline-org">Jenderal Soedirman University</p>
+                <p>
+                  Relevant coursework spanning statistics through applied
+                  modeling, forming the analytical foundation behind every
+                  project in this portfolio.
+                </p>
+                <div class="chip-row">
+                  <span class="chip chip-sm">Statistics</span
+                  ><span class="chip chip-sm">Probability</span>
+                  <span class="chip chip-sm">Linear Algebra</span
+                  ><span class="chip chip-sm">Mathematical Modeling</span>
+                  <span class="chip chip-sm">Numerical Methods</span
+                  ><span class="chip chip-sm">Operations Research</span>
+                  <span class="chip chip-sm">Differential Equations</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="timeline-item reveal">
+              <div class="timeline-dot"><i data-lucide="briefcase"></i></div>
+              <div class="timeline-content">
+                <span class="timeline-date">Jan - Feb 2025</span>
+                <h3>Data Analytics Intern</h3>
+                <p class="timeline-org">
+                  BPS Kota Bekasi (Statistics Indonesia — Bekasi City)
+                </p>
+                <ul>
+                  <li>
+                    Collected and processed statistical datasets from structured
+                    government sources
+                  </li>
+                  <li>
+                    Performed data cleaning and validation to ensure dataset
+                    accuracy
+                  </li>
+                  <li>
+                    Supported reporting activities and statistical data
+                    management
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="timeline-item reveal">
+              <div class="timeline-dot"><i data-lucide="users"></i></div>
+              <div class="timeline-content">
+                <span class="timeline-date">Organization</span>
+                <h3>Head of Advocacy Division</h3>
+                <p class="timeline-org">Mathematics Student Association</p>
+                <ul>
+                  <li>
+                    Led the advocacy division and managed organizational
+                    programs
+                  </li>
+                  <li>
+                    Coordinated internal teams and organized student activities
+                  </li>
+                  <li>Improved communication between students and faculty</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="timeline-item reveal">
+              <div class="timeline-dot"><i data-lucide="award"></i></div>
+              <div class="timeline-content">
+                <span class="timeline-date">2025 - 2026</span>
+                <h3>Undergraduate Thesis</h3>
+                <p class="timeline-org">
+                  SEAR Mathematical Modeling of TikTok Addiction
+                </p>
+                <p>
+                  Built a SEAR differential-equation model to analyze TikTok
+                  addiction among university students, using the Runge-Kutta
+                  method and sensitivity analysis, simulated in Python.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= PROJECTS ================= -->
+      <section id="projects" class="section section-alt">
+        <div class="container">
+          <p class="eyebrow reveal">Projects</p>
+          <h2 class="section-title reveal">Selected work</h2>
+          <p class="section-subtitle reveal">
+            5 projects covering the full analytics workflow starting from SQL
+            cleaning to executive-ready dashboards.
+          </p>
+
+          <div class="projects-toolbar reveal">
+            <div class="search-box">
+              <i data-lucide="search"></i>
+              <input
+                type="text"
+                id="project-search"
+                placeholder="Search projects..."
+              />
+            </div>
+            <div class="filter-chips" id="filter-chips">
+              <button class="filter-chip active" data-filter="all">All</button>
+              <button class="filter-chip" data-filter="SQL">SQL</button>
+              <button class="filter-chip" data-filter="Python">Python</button>
+              <button class="filter-chip" data-filter="Excel">Excel</button>
+              <button class="filter-chip" data-filter="Tableau">Tableau</button>
+            </div>
+          </div>
+
+          <div class="projects-grid" id="projects-grid">
+            <article class="project-card reveal" data-tech="SQL">
+              <div class="project-thumb" data-icon="database">01</div>
+              <div class="project-body">
+                <h3>Nashville Housing Data Cleaning</h3>
+                <p class="project-overview">
+                  End-to-end data cleaning of the Nashville housing dataset
+                  using SQL Server.
+                </p>
+                <p>
+                  <strong>Problem:</strong> Raw housing records contained
+                  missing values, duplicates, and inconsistent date and address
+                  formats.
+                </p>
+                <p>
+                  <strong>Solution:</strong> Standardized date formats, split
+                  address columns, removed duplicate records, and handled
+                  missing values to produce an analysis-ready dataset.
+                </p>
+                <p class="project-insight">
+                  <i data-lucide="lightbulb"></i> Consistent, well-structured
+                  data cut downstream analysis time significantly.
+                </p>
+                <div class="chip-row">
+                  <span class="chip chip-sm">SQL</span
+                  ><span class="chip chip-sm">SQL Server</span
+                  ><span class="chip chip-sm">Data Cleaning</span>
+                </div>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/agie-nugroho/Nashville-Housing-Data-Cleaning/blob/main/Nashville%20Housing%20Data%20Cleaning.sql"
+                    target="_blank"
+                    rel="noopener"
+                    ><svg
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.08.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.2.66.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"
+                      />
+                    </svg>
+                    Code</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-tech="Tableau">
+              <div class="project-thumb" data-icon="activity">02</div>
+              <div class="project-body">
+                <h3>COVID-19 Data Exploration</h3>
+                <p class="project-overview">
+                  Exploratory analysis of global COVID-19 datasets using
+                  advanced SQL.
+                </p>
+                <p>
+                  <strong>Problem:</strong> Understanding infection rate, death
+                  percentage, and vaccination progress across countries required
+                  querying large, evolving datasets.
+                </p>
+                <p>
+                  <strong>Solution:</strong> Used CTEs, views, aggregate
+                  functions, and window functions to calculate rolling infection
+                  and vaccination metrics for country-level comparison.
+                </p>
+                <p class="project-insight">
+                  <i data-lucide="lightbulb"></i> Window functions made rolling
+                  vaccination trends easy to compare across countries in a
+                  single query.
+                </p>
+                <div class="chip-row">
+                  <span class="chip chip-sm">SQL</span
+                  ><span class="chip chip-sm">CTE</span
+                  ><span class="chip chip-sm">Window Functions</span>
+                </div>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/agie-nugroho/COVID-19-Data-Exploration"
+                    target="_blank"
+                    rel="noopener"
+                    ><svg
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.08.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.2.66.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"
+                      />
+                    </svg>
+                    Code</a
+                  >
+                </div>
+                <div class="project-links">
+                  <a
+                    href="https://public.tableau.com/app/profile/agie.nugroho/viz/CovidGlobalAnalytics/Dashboard1?publish=yes"
+                    target="_blank"
+                    rel="noopener"
+                    ><svg
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.08.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.2.66.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"
+                      />
+                    </svg>
+                    Dashboard</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-tech="Python">
+              <div class="project-thumb" data-icon="shopping-cart">03</div>
+              <div class="project-body">
+                <h3>Shopping Cart Data Wrangling</h3>
+                <p class="project-overview">
+                  Python-based preprocessing and exploration of e-commerce
+                  shopping cart data.
+                </p>
+                <p>
+                  <strong>Problem:</strong> Raw transaction data contained
+                  missing values, duplicates, and needed new features for
+                  analysis.
+                </p>
+                <p>
+                  <strong>Solution:</strong> Used Pandas and NumPy for cleaning
+                  and feature engineering, then explored patterns visually with
+                  Matplotlib.
+                </p>
+                <p class="project-insight">
+                  <i data-lucide="lightbulb"></i> Feature engineering revealed
+                  purchase patterns that weren't visible in the raw columns.
+                </p>
+                <div class="chip-row">
+                  <span class="chip chip-sm">Pandas</span
+                  ><span class="chip chip-sm">NumPy</span
+                  ><span class="chip chip-sm">Matplotlib</span>
+                </div>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/agie-nugroho/shopping-cart-data-wrangling/tree/main"
+                    target="_blank"
+                    rel="noopener"
+                    ><svg
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.08.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.2.66.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"
+                      />
+                    </svg>
+                    Code</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-tech="Python">
+              <div class="project-thumb" data-icon="users">04</div>
+              <div class="project-body">
+                <h3>Healthcare WorkForce Analysis in Central Java (2022)</h3>
+                <p class="project-overview">
+                  This project demonstrates the process of Exploratory Data
+                  Analysis (EDA) using healthcare workforce data from Central
+                  Java Province in 2022.
+                </p>
+                <p>
+                  <strong>Problem:</strong> The business needed to understand
+                  the number of healthcare workers in Central Java Province.
+                </p>
+                <p>
+                  <strong>Solution:</strong> Cleaned the dataset, performed EDA
+                  and feature analysis, and visualized segment characteristics
+                  with Pandas and Matplotlib.
+                </p>
+                <p class="project-insight">
+                  <i data-lucide="lightbulb"></i> Find the best solution for the
+                  healthcare workforce in Central Java.
+                </p>
+                <div class="chip-row">
+                  <span class="chip chip-sm">Pandas</span
+                  ><span class="chip chip-sm">Matplotlib</span
+                  ><span class="chip chip-sm">EDA</span>
+                </div>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/agie-nugroho/healthcare-workforce-analysis-python"
+                    target="_blank"
+                    rel="noopener"
+                    ><svg
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.08.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.2.66.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"
+                      />
+                    </svg>
+                    Code</a
+                  >
+                </div>
+              </div>
+            </article>
+
+            <article class="project-card reveal" data-tech="Excel">
+              <div class="project-thumb" data-icon="brain">05</div>
+              <div class="project-body">
+                <h3>FIFA World Cup Player Analytics</h3>
+                <p class="project-overview">
+                  Analyzed FIFA World Cup player performance data to uncover
+                  individual and team performance trends using interactive
+                  visualizations and data analytics techniques. The project
+                  focused on evaluating key player statistics and identifying
+                  top-performing athletes across multiple performance metrics.
+                </p>
+                <p>
+                  <strong>Problem:</strong> Player performance data consists of
+                  numerous statistics, making it challenging to evaluate player
+                  contributions, compare athletes across teams, and identify
+                  standout performers efficiently.
+                </p>
+                <p>
+                  <strong>Solution:</strong> Cleaned and transformed the dataset
+                  before building an interactive analytics dashboard. Applied
+                  filtering, aggregation, and visualization techniques to
+                  compare players based on goals, assists, appearances, playing
+                  time, and other key performance indicators.
+                </p>
+                <p class="project-insight">
+                  <i data-lucide="lightbulb"></i> Identified the top-performing
+                  players across multiple performance metrics. Compared player
+                  contributions across different national teams.
+                </p>
+                <div class="chip-row">
+                  <span class="chip chip-sm">Excel</span
+                  ><span class="chip chip-sm">Pivot Table</span
+                  ><span class="chip chip-sm">Data Visualization</span>
+                </div>
+                <div class="project-links">
+                  <a
+                    href="https://github.com/agie-nugroho/Fifa-World-Cup-Player-Analytics"
+                    target="_blank"
+                    rel="noopener"
+                    ><svg
+                      viewBox="0 0 24 24"
+                      fill="currentColor"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.08.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.2.66.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"
+                      />
+                    </svg>
+                    Code</a
+                  >
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <p class="no-results" id="no-results" hidden>
+            No projects match your search — try another keyword or filter.
+          </p>
+        </div>
+      </section>
+
+      <!-- ================= CERTIFICATES ================= -->
+      <section id="certificates" class="section">
+        <div class="container">
+          <p class="eyebrow reveal">Certificates</p>
+          <h2 class="section-title reveal">Continuous learning</h2>
+
+          <div class="cert-grid">
+            <div class="cert-card reveal">
+              <div class="cert-badge"><i data-lucide="badge-check"></i></div>
+              <h3>Coding Camp powered by DBS Foundation</h3>
+              <p class="cert-year">Feb - Jul 2025</p>
+              <p>
+                An intensive program covering full stack web development
+                alongside applied data analytics tools.
+              </p>
+              <div class="chip-row">
+                <span class="chip chip-sm">Full Stack Web Development</span>
+                <span class="chip chip-sm">HTML</span>
+                <span class="chip chip-sm">CSS</span>
+                <span class="chip chip-sm">JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://www.linkedin.com/in/agie-nugroho/overlay/Position/2803459385/treasury/?profileId=ACoAAFSqoUQB9lA-YzVhGw1DMrVcMg5gjMpZ_mA"
+                  target="_blank"
+                  rel="noopener"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.08.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.2.66.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"
+                    />
+                  </svg>
+                  Credential</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="cert-grid">
+            <div class="cert-card reveal">
+              <div class="cert-badge"><i data-lucide="badge-check"></i></div>
+              <h3>Data Analyst Certification - Special Skill Indonesia</h3>
+              <p class="cert-year">Jul 2026</p>
+              <div class="chip-row">
+                <span class="chip chip-sm">Excel</span>
+                <span class="chip chip-sm">SQL</span>
+                <span class="chip chip-sm">Python</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://specialskill.id/certificate?cert_hash=cf8fe8cf7d41d501"
+                  target="_blank"
+                  rel="noopener"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.08.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.2.66.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"
+                    />
+                  </svg>
+                  Credential</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="cert-grid">
+            <div class="cert-card reveal">
+              <div class="cert-badge"><i data-lucide="badge-check"></i></div>
+              <h3>Fundamental Algoritma - Coding Studio</h3>
+              <p class="cert-year">Mei 2026</p>
+              <div class="chip-row">
+                <span class="chip chip-sm">Programming Logic</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://member.codingstudio.id/certificate/vMG2rkNNL8"
+                  target="_blank"
+                  rel="noopener"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.08.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.2.66.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"
+                    />
+                  </svg>
+                  Credential</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="cert-grid">
+            <div class="cert-card reveal">
+              <div class="cert-badge"><i data-lucide="badge-check"></i></div>
+              <h3>Mahir Join SQL - Ngulik Data</h3>
+              <p class="cert-year">April 2026</p>
+              <div class="chip-row">
+                <span class="chip chip-sm">JOIN SQL</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://ngulikdata.com/certificates/N-p5hM_FcPSB"
+                  target="_blank"
+                  rel="noopener"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.08.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.2.66.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"
+                    />
+                  </svg>
+                  Credential</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="cert-grid">
+            <div class="cert-card reveal">
+              <div class="cert-badge"><i data-lucide="badge-check"></i></div>
+              <h3>Fundamental Database MySQL - Coding Studio</h3>
+              <p class="cert-year">Januari 2026</p>
+              <div class="chip-row">
+                <span class="chip chip-sm">MySQL</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://member.codingstudio.id/certificate/AOb43946fQ"
+                  target="_blank"
+                  rel="noopener"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.08.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.2.66.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"
+                    />
+                  </svg>
+                  Credential</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="cert-grid">
+            <div class="cert-card reveal">
+              <div class="cert-badge"><i data-lucide="badge-check"></i></div>
+              <h3>Fundamental Python - Coding Studio</h3>
+              <p class="cert-year">December 2025</p>
+              <div class="chip-row">
+                <span class="chip chip-sm">Python Programming and Library</span>
+              </div>
+              <div class="project-links">
+                <a
+                  href="https://member.codingstudio.id/certificate/m2BgACEqAo"
+                  target="_blank"
+                  rel="noopener"
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.08.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.2.66.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"
+                    />
+                  </svg>
+                  Credential</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= Contact ================= -->
+      <section id="contact" class="section section-alt">
+        <div class="container">
+          <p class="eyebrow reveal">Contact</p>
+          <h2 class="section-title reveal">Let's work together</h2>
+          <p class="section-subtitle reveal">
+            Open to Data Analyst roles, internships, and collaboration | reach
+            out any time.
+          </p>
+
+          <div class="contact-grid">
+            <div class="contact-cards">
+              <a
+                class="contact-card reveal"
+                href="mailto:agienugroho1671@gmail.com"
+              >
+                <i data-lucide="mail"></i>
+                <div>
+                  <span>Email</span>
+                  <p>agienugroho1671@gmail.com</p>
+                </div>
+              </a>
+              <a
+                class="contact-card reveal"
+                href="https://www.linkedin.com/in/agie-nugroho/"
+                target="_blank"
+                rel="noopener"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.15 1.45-2.15 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"
+                  />
+                </svg>
+                <div>
+                  <span>LinkedIn</span>
+                  <p>Agie Nugroho</p>
+                </div>
+              </a>
+              <a
+                class="contact-card reveal"
+                href="https://github.com/agie-nugroho"
+                target="_blank"
+                rel="noopener"
+              >
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path
+                    d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.08.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.2.66.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"
+                  />
+                </svg>
+                <div>
+                  <span>GitHub</span>
+                  <p>agie-nugroho</p>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div>
+          <span class="brand-mark">AN</span>
+          <p>Agie Nugroho — Data Analyst</p>
+        </div>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="footer-socials">
+          <a
+            href="https://github.com/agie-nugroho"
+            target="_blank"
+            rel="noopener"
+            aria-label="GitHub"
+            ><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M12 .5C5.73.5.5 5.73.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.11-3.2.7-3.88-1.36-3.88-1.36-.53-1.34-1.29-1.7-1.29-1.7-1.05-.72.08-.71.08-.71 1.17.08 1.78 1.2 1.78 1.2 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.08.78 2.17 0 1.57-.01 2.83-.01 3.22 0 .3.2.66.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.73 18.27.5 12 .5Z"
+              /></svg
+          ></a>
+          <a
+            href="https://www.linkedin.com/in/agie-nugroho/"
+            target="_blank"
+            rel="noopener"
+            aria-label="LinkedIn"
+            ><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path
+                d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.15 1.45-2.15 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45Z"
+              /></svg
+          ></a>
+          <a href="mailto:agienugroho1671@gmail.com" aria-label="Email"
+            ><i data-lucide="mail"></i
+          ></a>
+        </div>
+      </div>
+      <p class="footer-copy">
+        © <span id="year"></span> Agie Nugroho. Built with data, curiosity, and
+        a lot of coffee.
+      </p>
+    </footer>
+
+    <button id="back-to-top" aria-label="Back to top">
+      <i data-lucide="arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
